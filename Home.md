@@ -1,0 +1,3 @@
+# Welcome to the ulauncher-speedtest wiki!
+
+On the following pages, you will learn how to install the required dependencies with the Installation Script and how to add the extension into Ulauncher.
