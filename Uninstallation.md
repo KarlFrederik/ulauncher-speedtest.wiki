@@ -14,3 +14,5 @@ Now type: `sudo bash deinstallscript.sh`
 
 Accept the changes. 
 When the script is finished, you successfully uninstalled the dependencies listed above.
+
+Now go into the Ulauncher settings, go to extensions, click on **"Speedtest"** and click the little arrow beside **"Save"**, now click on **"Remove"**.
