@@ -5,3 +5,6 @@ On the following pages, you will learn how to install the required dependencies 
 # Installation
 
 [Click here](https://github.com/KarlFrederik/ulauncher-speedtest/wiki/Installation)
+
+# Uninstall
+[Click here](https://github.com/KarlFrederik/ulauncher-speedtest/wiki/Uninstallation)
